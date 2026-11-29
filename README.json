@@ -19,7 +19,7 @@
             "open_issues": 826,
             "owner": "plotly",
             "repo": "plotly.js",
-            "stars": 18393,
+            "stars": 18392,
             "topics": [
               "charting-library",
               "charts",
@@ -47,7 +47,7 @@
             "language": "JavaScript",
             "license": "BSD-3-Clause",
             "last_commit": "2026-11-24T01:25:08Z",
-            "open_issues": 511,
+            "open_issues": 512,
             "owner": "vega",
             "repo": "vega",
             "stars": 12056,
@@ -132,7 +132,7 @@
             "open_issues": 131,
             "owner": "metricsgraphics",
             "repo": "metrics-graphics",
-            "stars": 7387,
+            "stars": 7388,
             "topics": []
           },
           "first_seen": "2026-08-28T16:56:55.200Z"
@@ -227,7 +227,7 @@
             "language": "TypeScript",
             "license": "BSD-3-Clause",
             "last_commit": "2026-11-24T17:20:04Z",
-            "open_issues": 837,
+            "open_issues": 838,
             "owner": "vega",
             "repo": "vega-lite",
             "stars": 5568,
@@ -321,7 +321,7 @@
             "open_issues": 336,
             "owner": "palantir",
             "repo": "plottable",
-            "stars": 3134,
+            "stars": 3133,
             "topics": [
               "chart",
               "chart-component",
@@ -1185,11 +1185,11 @@
                 "id": 40345658,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-28T05:30:16Z",
+                "last_commit": "2026-11-29T13:32:04Z",
                 "open_issues": 463,
                 "owner": "recharts",
                 "repo": "recharts",
-                "stars": 27781,
+                "stars": 27787,
                 "topics": [
                   "chart",
                   "charting-library",
@@ -1221,7 +1221,7 @@
                 "open_issues": 170,
                 "owner": "airbnb",
                 "repo": "visx",
-                "stars": 21121,
+                "stars": 21125,
                 "topics": [
                   "chart",
                   "d3",
@@ -1251,7 +1251,7 @@
                 "open_issues": 75,
                 "owner": "plouc",
                 "repo": "nivo",
-                "stars": 14143,
+                "stars": 14144,
                 "topics": [
                   "canvas",
                   "charts",
@@ -1281,7 +1281,7 @@
                 "open_issues": 95,
                 "owner": "FormidableLabs",
                 "repo": "victory",
-                "stars": 11265,
+                "stars": 11266,
                 "topics": [
                   "charts",
                   "d3",
@@ -1307,7 +1307,7 @@
                 "open_issues": 343,
                 "owner": "uber",
                 "repo": "react-vis",
-                "stars": 8781,
+                "stars": 8780,
                 "topics": [
                   "chart",
                   "charting-library",
@@ -1601,7 +1601,7 @@
                 "open_issues": 4,
                 "owner": "0x8f701",
                 "repo": "Vs",
-                "stars": 162,
+                "stars": 161,
                 "topics": [
                   "d3v4",
                   "data-visualization",
@@ -2090,7 +2090,7 @@
             "open_issues": 21,
             "owner": "riccardoscalco",
             "repo": "textures",
-            "stars": 6088,
+            "stars": 6090,
             "topics": [
               "d3",
               "patterns",
@@ -2753,11 +2753,11 @@
             "id": 26066727,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-28T13:27:54Z",
-            "open_issues": 2001,
+            "last_commit": "2026-11-29T10:08:56Z",
+            "open_issues": 2010,
             "owner": "mermaid-js",
             "repo": "mermaid",
-            "stars": 91298,
+            "stars": 91308,
             "topics": [
               "diagrams",
               "diagrams-as-code",
@@ -2787,7 +2787,7 @@
             "open_issues": 0,
             "owner": "jasondavies",
             "repo": "d3-cloud",
-            "stars": 3950,
+            "stars": 3951,
             "topics": [
               "d3",
               "layout-algorithm",
@@ -3142,7 +3142,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T13:39:57.598Z",
+    "last_updated": "2026-11-29T13:48:47.124Z",
     "original_repository_info": {
       "archived": false,
       "description": "A list of D3 libraries, plugins and utilities",
